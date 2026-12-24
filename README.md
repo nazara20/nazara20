@@ -26,4 +26,4 @@ Laravel, Livewire, Tailwind CSS, Vue, MySQL
 
 ## Contact
 
-[Portfolio](https://mnazarabdillah.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mnazara/)
+[Portfolio](https://mnazarabdillah.netlify.app) · [LinkedIn](https://www.linkedin.com/in/mnazara/)
