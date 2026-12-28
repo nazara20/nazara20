@@ -4,7 +4,7 @@ I turn tedious work into apps people can simply use.
 
 I am a full stack web developer in Banjarmasin, Indonesia, working mostly with Laravel. I have built attendance for field officers, stock and bookkeeping for a shop, car rental booking, and an AI learning companion. Since 2022 I have worked as a programmer at Digitaliz, Yayasan Hasnur Centre.
 
-See the projects with pictures and short films on [my portfolio](https://mnazarabdillah.netlify.app).
+See the projects with pictures and short films on [my portfolio](https://mnazarabdillah.my.id).
 
 ## Selected projects
 
@@ -29,4 +29,4 @@ The code for these projects is private.
 
 ## Contact
 
-[Portfolio](https://mnazarabdillah.netlify.app) · [LinkedIn](https://www.linkedin.com/in/mnazara/)
+[Portfolio](https://mnazarabdillah.my.id) · [LinkedIn](https://www.linkedin.com/in/mnazara/)
