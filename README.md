@@ -9,7 +9,7 @@ See the projects with pictures and short films on [my portfolio](https://mnazara
 ## Selected projects
 
 - The New You Institute LMX, with Spinotek: a learning platform. I built its four AI features: a learning companion, a reflection coach, a content assistant, and a reporting assistant.
-- Digitaliz Evolve, team project: client interviews are transcribed live, then analyzed into findings and solution maps. I built the transcription and the analysis.
+- [Document scanner](https://camdocumentscanner.netlify.app): finds the edges of a page, straightens it, removes the shadows, and saves a PDF without a watermark. The photos stay on your device.
 - [HydroPart](https://hydropart.spinotek.com), for Spinotek: one system for a hydraulic hose shop, with sales, stock, receivables, and profit and loss.
 - [Sandal Gapit](https://sandalgapit.tapinkab.go.id): public order and fire officers in Tapin Regency check in by location, see their duty schedule, and send reports from the field.
 - [Aksi Cerdas](https://aksicerdas.com): book a tutor, take courses and quizzes, and pay on one website.
